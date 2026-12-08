@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>James Wang — Senior Game Developer (Unity &amp; Unreal)</title>
+  <meta name="description" content="Portfolio of James Wang, a senior game developer specializing in Unity and Unreal Engine. Shipped titles on Steam, the App Store, VR, and Web3." />
+  <meta property="og:title" content="James Wang — Senior Game Developer" />
+  <meta property="og:description" content="Unity &amp; Unreal game developer with shipped titles on Steam, the App Store, VR, and Web3." />
+  <meta property="og:image" content="assets/img/hero.png" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#070b1a" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="nav__logo" aria-label="Home">
+        <span class="nav__logo-mark">JW</span>
+        <span class="nav__logo-text">James Wang</span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#shipped">Shipped</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact" class="btn btn--small">Hire me</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero__glow"></div>
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow"><span class="dot"></span> Available for freelance &amp; contract work</p>
+          <h1 class="hero__title">
+            I build games<br />
+            <span class="gradient-text">players remember.</span>
+          </h1>
+          <p class="hero__lead">
+            I'm <strong>James Wang</strong>, a senior game developer working in <strong>Unity</strong> and
+            <strong>Unreal Engine</strong>. I've shipped titles on Steam and the App Store, and built
+            VR, mobile, and Web3 games from prototype to launch.
+          </p>
+          <div class="hero__cta">
+            <a href="#work" class="btn">View my work</a>
+            <a href="#contact" class="btn btn--ghost">Get in touch</a>
+          </div>
+          <div class="hero__engines">
+            <span class="engine">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.5 2.9 6.75v10.5L12 22.5l9.1-5.25V6.75L12 1.5Zm0 2.31 6.8 3.93-2.36 1.36L12 6.53 7.56 9.1 5.2 7.74 12 3.81ZM4.9 9.47l2.36 1.36v5.1L4.9 14.57V9.47Zm14.2 0v5.1l-2.36 1.36v-5.1l2.36-1.36ZM9.26 12l2.74-1.58L14.74 12v3.17L12 16.75l-2.74-1.58V12Zm-1.7 5.1L12 19.67l4.44-2.57.01 2.73L12 22.4l-4.45-2.57.01-2.73Z"/></svg>
+              Unity
+            </span>
+            <span class="engine">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="currentColor" d="M10.2 6.8c-1.9.6-3.3 2.1-3.7 4 .9-1 1.6-1.3 1.6-1.3v6.1c0 .4-.3.7-.3.7s1.6.9 3.4-.4v-4.7l1.6-1.2 1.9 1.6v4.8s1.4.6 2.9-.8c-.4-.3-.6-.8-.6-1.3V9.6c-1.4-1.1-2.9-2-2.9-2v6.1l-1.8-1.5V7.9c-.6-.6-1.3-1-2.1-1.1Z"/></svg>
+              Unreal Engine
+            </span>
+            <span class="engine">C#</span>
+            <span class="engine">C++</span>
+            <span class="engine">Blueprints</span>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__card">
+            <img src="assets/img/hero.png" alt="Fantasy game environment artwork" />
+          </div>
+          <div class="hero__stat hero__stat--a">
+            <strong>20+</strong><span>Projects built</span>
+          </div>
+          <div class="hero__stat hero__stat--b">
+            <strong>PC · Mobile · VR</strong><span>Multi-platform</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="platforms">
+      <div class="container platforms__inner">
+        <span>Shipped on</span>
+        <ul>
+          <li>Steam</li>
+          <li>App Store</li>
+          <li>SteamVR</li>
+          <li>Wavedash</li>
+          <li>Web3</li>
+          <li>Mobile</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="shipped">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Shipped Titles</p>
+          <h2>Released games you can play today</h2>
+          <p class="section__sub">Commercial games released on Steam, the App Store, and the web.</p>
+        </div>
+        <div class="featured-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="work">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Portfolio</p>
+          <h2>All projects</h2>
+          <p class="section__sub">Shipped games, client work, and gameplay prototypes across every major platform.</p>
+        </div>
+        <div class="filters" id="filters" role="tablist">
+          <button class="filter is-active" data-filter="all">All</button>
+          <button class="filter" data-filter="pc">PC</button>
+          <button class="filter" data-filter="mobile">Mobile</button>
+          <button class="filter" data-filter="browser">Browser</button>
+          <button class="filter" data-filter="vr">VR</button>
+          <button class="filter" data-filter="web3">Web3</button>
+          <button class="filter" data-filter="prototype">Prototypes</button>
+        </div>
+        <div class="grid" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container about">
+        <figure class="about__photo">
+          <img src="assets/img/james-headshot.jpg" alt="Portrait of James Wang" loading="lazy" />
+          <figcaption>
+            <strong>James Wang</strong>
+            <span>Senior Game Developer · Unity &amp; Unreal</span>
+          </figcaption>
+        </figure>
+        <div class="about__content">
+        <div class="about__text">
+          <p class="eyebrow">About</p>
+          <h2>From first prototype to store launch</h2>
+          <p>
+            I'm a senior game developer who has worked across the full spectrum of game development — from
+            fast-iteration hyper-casual mobile games to multiplayer PC titles, VR experiences, and
+            blockchain-integrated games.
+          </p>
+          <p>
+            I care about tight gameplay feel, clean and maintainable architecture, and shipping on time.
+            Whether you need a full game built, a prototype validated, or an experienced engineer to
+            join your team, I can help.
+          </p>
+          <a href="#contact" class="btn">Let's work together</a>
+        </div>
+        <div class="about__skills">
+          <div class="skill-card">
+            <h3>Engines &amp; Languages</h3>
+            <ul class="chips">
+              <li>Unity</li><li>Unreal Engine</li><li>C#</li><li>C++</li><li>Blueprints</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Platforms</h3>
+            <ul class="chips">
+              <li>PC / Steam</li><li>iOS</li><li>Android</li><li>VR</li><li>WebGL</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Specialties</h3>
+            <ul class="chips">
+              <li>Gameplay Programming</li><li>Multiplayer</li><li>Physics</li><li>UI / UX</li>
+              <li>Hyper-casual</li><li>Web3 Integration</li>
+            </ul>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact__card">
+          <img class="contact__avatar" src="assets/img/james-headshot.jpg" alt="James Wang" loading="lazy" />
+          <p class="eyebrow">Contact</p>
+          <h2>Have a project in mind?</h2>
+          <p class="section__sub">I'm open to freelance projects, contract roles, and full-time opportunities. Reach out and I'll get back to you quickly.</p>
+          <a class="contact__email" href="mailto:legend9447.dev@gmail.com">legend9447.dev@gmail.com</a>
+          <div class="contact__links">
+            <a href="http://t.me/JamesWang7277" target="_blank" rel="noopener" class="social">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.94 4.3 18.7 19.6c-.24 1.08-.88 1.34-1.78.84l-4.92-3.63-2.37 2.29c-.26.26-.48.48-.99.48l.35-5.02 9.13-8.25c.4-.35-.09-.55-.61-.2L6.2 13.2 1.35 11.68c-1.05-.33-1.07-1.05.22-1.56L20.56 2.8c.88-.32 1.65.2 1.38 1.5Z"/></svg>
+              Telegram
+            </a>
+            <a href="https://discord.gg/jzUV7wpKC6" target="_blank" rel="noopener" class="social">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.32 4.37A19.8 19.8 0 0 0 15.39 2.8c-.21.38-.46.9-.63 1.3a18.4 18.4 0 0 0-5.5 0c-.18-.41-.43-.92-.64-1.3a19.7 19.7 0 0 0-4.93 1.53C.57 9.04-.27 13.6.15 18.1a19.9 19.9 0 0 0 6.04 3.05c.49-.66.92-1.37 1.3-2.1-.71-.27-1.4-.6-2.04-.98.17-.13.34-.26.5-.39a14.2 14.2 0 0 0 12.1 0l.5.39c-.65.39-1.33.72-2.05.99.38.73.81 1.43 1.3 2.1a19.8 19.8 0 0 0 6.05-3.06c.5-5.2-.84-9.72-3.53-13.73ZM8.02 15.33c-1.18 0-2.16-1.08-2.16-2.42 0-1.33.96-2.42 2.16-2.42 1.21 0 2.18 1.1 2.16 2.42 0 1.34-.96 2.42-2.16 2.42Zm7.97 0c-1.18 0-2.15-1.08-2.15-2.42 0-1.33.95-2.42 2.15-2.42 1.21 0 2.18 1.1 2.16 2.42 0 1.34-.95 2.42-2.16 2.42Z"/></svg>
+              Discord
+            </a>
+            <a href="https://www.instagram.com/gamer_9447/" target="_blank" rel="noopener" class="social">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16ZM12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.3-1.46.72-2.13 1.38A5.9 5.9 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.3.79.72 1.46 1.38 2.13a5.9 5.9 0 0 0 2.13 1.38c.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.9 5.9 0 0 0 2.13-1.38 5.9 5.9 0 0 0 1.38-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.9 5.9 0 0 0-1.38-2.13A5.9 5.9 0 0 0 19.86.63c-.76-.3-1.64-.5-2.91-.56C15.67.01 15.26 0 12 0Zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32ZM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88Z"/></svg>
+              Instagram
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year"></span> James Wang. All rights reserved.</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="modal" id="videoModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-label="Project video">
+      <button class="modal__close" data-close aria-label="Close video">×</button>
+      <div class="modal__video" id="modalVideo"></div>
+    </div>
+  </div>
+
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
