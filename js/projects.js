@@ -132,6 +132,15 @@ window.PROJECTS = [
     clip: "assets/img/sword-duel.mp4",
   },
   {
+    title: "The Frontier",
+    category: "mobile",
+    tags: ["Slots", "Casino", "Mobile"],
+    blurb: "Wild West slot game with 5×3 reels, bonus symbols, and a four-tier progressive jackpot (Grand, Major, Minor, Mini).",
+    image: "assets/img/the-frontier-poster.jpg",
+    clip: "assets/img/the-frontier.mp4",
+    portrait: true,
+  },
+  {
     title: "Medabots",
     category: "mobile",
     tags: ["Android", "RPG", "Card Battle"],
